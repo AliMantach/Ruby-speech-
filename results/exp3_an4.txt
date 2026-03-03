@@ -1,0 +1,365 @@
+C:/Users/MANTACH/Downloads/ruby_speech-1 - Copy/ruby_speech/lib/ruby_speech.rb:24: warning: already initialized constant RUBY_SPEECH_NATIVE
+bin/exp3_an4.rb:19: warning: previous definition of RUBY_SPEECH_NATIVE was here
+======================================================================
+  Experiment 3: AN4 Connected Speech Recognition
+  Gaussians: 4 | Iterations: 15
+  CMVN: per-utterance | Native: true
+======================================================================
+[21:54:19] INFO: AN4: 948 train, 130 test, 102 dict entries
+
+  Train: 948 | Test: 130
+  Dictionary: 102 words
+  Phones: 34
+  Extracting MFCC features (per-utterance CMVN)...
+  Done: 1078 utterances in 6.1s
+
+  Training (948 utterances, 4G, 15 iterations)...
+[21:54:25] INFO: Starting acoustic model training with 948 utterances
+[21:54:25] INFO: Phoneme inventory: 34 phones
+[21:54:25] INFO: Feature dimensionality: 39
+[21:54:25] INFO: Flat-start initialization...
+[21:54:26] INFO:   Global mean/variance computed from 100102 frames
+[21:54:26] INFO: === Training Iteration 1/15 ===
+[21:54:26] INFO:   Split Gaussians → 1 components per state
+[21:54:26] INFO:     100/948 utterances (448.0 utt/s)
+[21:54:26] INFO:     200/948 utterances (477.4 utt/s)
+[21:54:26] INFO:     300/948 utterances (485.9 utt/s)
+[21:54:26] INFO:     400/948 utterances (511.2 utt/s)
+[21:54:27] INFO:     500/948 utterances (511.7 utt/s)
+[21:54:27] INFO:     600/948 utterances (526.4 utt/s)
+[21:54:27] INFO:     700/948 utterances (522.0 utt/s)
+[21:54:27] INFO:     800/948 utterances (526.9 utt/s)
+[21:54:27] INFO:     900/948 utterances (526.9 utt/s)
+[21:54:27] INFO:   Processed 948/948 utterances in 1.8s (515.5 utt/s)
+[21:54:27] INFO:   Total log-likelihood: -1817173.0
+[21:54:27] INFO:   Improvement: Infinity (relative: Infinity%)
+[21:54:27] INFO: === Training Iteration 2/15 ===
+[21:54:28] INFO:     100/948 utterances (431.2 utt/s)
+[21:54:28] INFO:     200/948 utterances (453.5 utt/s)
+[21:54:28] INFO:     300/948 utterances (486.4 utt/s)
+[21:54:28] INFO:     400/948 utterances (510.6 utt/s)
+[21:54:28] INFO:     500/948 utterances (526.4 utt/s)
+[21:54:29] INFO:     600/948 utterances (540.3 utt/s)
+[21:54:29] INFO:     700/948 utterances (545.9 utt/s)
+[21:54:29] INFO:     800/948 utterances (552.6 utt/s)
+[21:54:29] INFO:     900/948 utterances (555.7 utt/s)
+[21:54:29] INFO:   Processed 948/948 utterances in 1.7s (556.3 utt/s)
+[21:54:29] INFO:   Total log-likelihood: -1801920.86
+[21:54:29] INFO:   Improvement: 15252.1353 (relative: 0.8393%)
+[21:54:29] INFO: === Training Iteration 3/15 ===
+[21:54:29] INFO:     100/948 utterances (499.6 utt/s)
+[21:54:29] INFO:     200/948 utterances (512.5 utt/s)
+[21:54:30] INFO:     300/948 utterances (530.7 utt/s)
+[21:54:30] INFO:     400/948 utterances (548.5 utt/s)
+[21:54:30] INFO:     500/948 utterances (550.8 utt/s)
+[21:54:30] INFO:     600/948 utterances (559.5 utt/s)
+[21:54:30] INFO:     700/948 utterances (559.8 utt/s)
+[21:54:31] INFO:     800/948 utterances (564.6 utt/s)
+[21:54:31] INFO:     900/948 utterances (566.0 utt/s)
+[21:54:31] INFO:   Processed 948/948 utterances in 1.7s (566.8 utt/s)
+[21:54:31] INFO:   Total log-likelihood: -1563769.91
+[21:54:31] INFO:   Improvement: 238150.9572 (relative: 13.2165%)
+[21:54:31] INFO: === Training Iteration 4/15 ===
+[21:54:31] INFO:     100/948 utterances (570.8 utt/s)
+[21:54:31] INFO:     200/948 utterances (529.6 utt/s)
+[21:54:31] INFO:     300/948 utterances (545.7 utt/s)
+[21:54:31] INFO:     400/948 utterances (555.8 utt/s)
+[21:54:32] INFO:     500/948 utterances (560.1 utt/s)
+[21:54:32] INFO:     600/948 utterances (568.6 utt/s)
+[21:54:32] INFO:     700/948 utterances (567.8 utt/s)
+[21:54:32] INFO:     800/948 utterances (571.9 utt/s)
+[21:54:32] INFO:     900/948 utterances (575.0 utt/s)
+[21:54:32] INFO:   Processed 948/948 utterances in 1.6s (575.5 utt/s)
+[21:54:32] INFO:   Total log-likelihood: -883001.11
+[21:54:32] INFO:   Improvement: 680768.7952 (relative: 43.5338%)
+[21:54:32] INFO: === Training Iteration 5/15 ===
+[21:54:33] INFO:     100/948 utterances (515.5 utt/s)
+[21:54:33] INFO:     200/948 utterances (487.7 utt/s)
+[21:54:33] INFO:     300/948 utterances (510.2 utt/s)
+[21:54:33] INFO:     400/948 utterances (526.2 utt/s)
+[21:54:33] INFO:     500/948 utterances (536.7 utt/s)
+[21:54:34] INFO:     600/948 utterances (547.2 utt/s)
+[21:54:34] INFO:     700/948 utterances (550.4 utt/s)
+[21:54:34] INFO:     800/948 utterances (552.5 utt/s)
+[21:54:34] INFO:     900/948 utterances (554.7 utt/s)
+[21:54:34] INFO:   Processed 948/948 utterances in 1.7s (554.0 utt/s)
+[21:54:34] INFO:   Total log-likelihood: -564267.16
+[21:54:34] INFO:   Improvement: 318733.9491 (relative: 36.0967%)
+[21:54:34] INFO: === Training Iteration 6/15 ===
+[21:54:34] INFO:   Split Gaussians → 2 components per state
+[21:54:34] INFO:     100/948 utterances (352.9 utt/s)
+[21:54:35] INFO:     200/948 utterances (334.2 utt/s)
+[21:54:35] INFO:     300/948 utterances (338.4 utt/s)
+[21:54:35] INFO:     400/948 utterances (339.8 utt/s)
+[21:54:36] INFO:     500/948 utterances (339.8 utt/s)
+[21:54:36] INFO:     600/948 utterances (345.5 utt/s)
+[21:54:36] INFO:     700/948 utterances (343.8 utt/s)
+[21:54:36] INFO:     800/948 utterances (345.1 utt/s)
+[21:54:37] INFO:     900/948 utterances (344.7 utt/s)
+[21:54:37] INFO:   Processed 948/948 utterances in 2.8s (344.3 utt/s)
+[21:54:37] INFO:   Total log-likelihood: -476862.19
+[21:54:37] INFO:   Improvement: 87404.9697 (relative: 15.49%)
+[21:54:37] INFO: === Training Iteration 7/15 ===
+[21:54:37] INFO:     100/948 utterances (305.5 utt/s)
+[21:54:38] INFO:     200/948 utterances (304.1 utt/s)
+[21:54:38] INFO:     300/948 utterances (298.8 utt/s)
+[21:54:38] INFO:     400/948 utterances (311.8 utt/s)
+[21:54:38] INFO:     500/948 utterances (316.9 utt/s)
+[21:54:39] INFO:     600/948 utterances (324.9 utt/s)
+[21:54:39] INFO:     700/948 utterances (325.8 utt/s)
+[21:54:39] INFO:     800/948 utterances (329.3 utt/s)
+[21:54:40] INFO:     900/948 utterances (330.7 utt/s)
+[21:54:40] INFO:   Processed 948/948 utterances in 2.9s (331.2 utt/s)
+[21:54:40] INFO:   Total log-likelihood: -193594.71
+[21:54:40] INFO:   Improvement: 283267.4872 (relative: 59.4024%)
+[21:54:40] INFO: === Training Iteration 8/15 ===
+[21:54:40] INFO:     100/948 utterances (336.4 utt/s)
+[21:54:40] INFO:     200/948 utterances (314.8 utt/s)
+[21:54:41] INFO:     300/948 utterances (321.0 utt/s)
+[21:54:41] INFO:     400/948 utterances (329.0 utt/s)
+[21:54:41] INFO:     500/948 utterances (333.7 utt/s)
+[21:54:42] INFO:     600/948 utterances (340.4 utt/s)
+[21:54:42] INFO:     700/948 utterances (339.9 utt/s)
+[21:54:42] INFO:     800/948 utterances (343.5 utt/s)
+[21:54:42] INFO:     900/948 utterances (344.0 utt/s)
+[21:54:43] INFO:   Processed 948/948 utterances in 2.8s (343.2 utt/s)
+[21:54:43] INFO:   Total log-likelihood: 4582.49
+[21:54:43] INFO:   Improvement: 198177.1992 (relative: 102.3671%)
+[21:54:43] INFO: === Training Iteration 9/15 ===
+[21:54:43] INFO:     100/948 utterances (339.0 utt/s)
+[21:54:43] INFO:     200/948 utterances (313.2 utt/s)
+[21:54:43] INFO:     300/948 utterances (321.0 utt/s)
+[21:54:44] INFO:     400/948 utterances (329.5 utt/s)
+[21:54:44] INFO:     500/948 utterances (334.3 utt/s)
+[21:54:44] INFO:     600/948 utterances (340.1 utt/s)
+[21:54:45] INFO:     700/948 utterances (340.3 utt/s)
+[21:54:45] INFO:     800/948 utterances (343.4 utt/s)
+[21:54:45] INFO:     900/948 utterances (345.3 utt/s)
+[21:54:45] INFO:   Processed 948/948 utterances in 2.7s (345.8 utt/s)
+[21:54:45] INFO:   Total log-likelihood: 181302.09
+[21:54:45] INFO:   Improvement: 176719.593 (relative: 3856.4067%)
+[21:54:45] INFO: === Training Iteration 10/15 ===
+[21:54:46] INFO:     100/948 utterances (352.1 utt/s)
+[21:54:46] INFO:     200/948 utterances (328.3 utt/s)
+[21:54:46] INFO:     300/948 utterances (337.8 utt/s)
+[21:54:46] INFO:     400/948 utterances (344.8 utt/s)
+[21:54:47] INFO:     500/948 utterances (347.8 utt/s)
+[21:54:47] INFO:     600/948 utterances (352.5 utt/s)
+[21:54:47] INFO:     700/948 utterances (350.6 utt/s)
+[21:54:48] INFO:     800/948 utterances (351.4 utt/s)
+[21:54:48] INFO:     900/948 utterances (350.7 utt/s)
+[21:54:48] INFO:   Processed 948/948 utterances in 2.7s (350.5 utt/s)
+[21:54:48] INFO:   Total log-likelihood: 273455.37
+[21:54:48] INFO:   Improvement: 92153.2837 (relative: 50.8286%)
+[21:54:48] INFO: === Training Iteration 11/15 ===
+[21:54:48] INFO:   Split Gaussians → 4 components per state
+[21:54:48] INFO:     100/948 utterances (211.1 utt/s)
+[21:54:49] INFO:     200/948 utterances (198.2 utt/s)
+[21:54:50] INFO:     300/948 utterances (196.1 utt/s)
+[21:54:50] INFO:     400/948 utterances (199.3 utt/s)
+[21:54:51] INFO:     500/948 utterances (199.6 utt/s)
+[21:54:51] INFO:     600/948 utterances (202.4 utt/s)
+[21:54:51] INFO:     700/948 utterances (201.8 utt/s)
+[21:54:52] INFO:     800/948 utterances (203.2 utt/s)
+[21:54:52] INFO:     900/948 utterances (203.7 utt/s)
+[21:54:53] INFO:   Processed 948/948 utterances in 4.7s (203.8 utt/s)
+[21:54:53] INFO:   Total log-likelihood: 215518.0
+[21:54:53] INFO:   Improvement: -57937.3658 (relative: 21.1871%)
+[21:54:53] INFO: === Training Iteration 12/15 ===
+[21:54:53] INFO:     100/948 utterances (216.1 utt/s)
+[21:54:54] INFO:     200/948 utterances (201.5 utt/s)
+[21:54:54] INFO:     300/948 utterances (199.1 utt/s)
+[21:54:55] INFO:     400/948 utterances (201.7 utt/s)
+[21:54:55] INFO:     500/948 utterances (199.4 utt/s)
+[21:54:56] INFO:     600/948 utterances (201.8 utt/s)
+[21:54:56] INFO:     700/948 utterances (200.4 utt/s)
+[21:54:57] INFO:     800/948 utterances (201.3 utt/s)
+[21:54:57] INFO:     900/948 utterances (201.3 utt/s)
+[21:54:57] INFO:   Processed 948/948 utterances in 4.7s (199.7 utt/s)
+[21:54:57] INFO:   Total log-likelihood: 387225.88
+[21:54:57] INFO:   Improvement: 171707.871 (relative: 79.6722%)
+[21:54:57] INFO: === Training Iteration 13/15 ===
+[21:54:58] INFO:     100/948 utterances (198.6 utt/s)
+[21:54:58] INFO:     200/948 utterances (190.2 utt/s)
+[21:54:59] INFO:     300/948 utterances (192.6 utt/s)
+[21:54:59] INFO:     400/948 utterances (195.7 utt/s)
+[21:55:00] INFO:     500/948 utterances (197.1 utt/s)
+[21:55:00] INFO:     600/948 utterances (198.9 utt/s)
+[21:55:01] INFO:     700/948 utterances (198.6 utt/s)
+[21:55:01] INFO:     800/948 utterances (199.2 utt/s)
+[21:55:02] INFO:     900/948 utterances (199.6 utt/s)
+[21:55:02] INFO:   Processed 948/948 utterances in 4.8s (199.4 utt/s)
+[21:55:02] INFO:   Total log-likelihood: 504923.25
+[21:55:02] INFO:   Improvement: 117697.3739 (relative: 30.395%)
+[21:55:02] INFO: === Training Iteration 14/15 ===
+[21:55:03] INFO:     100/948 utterances (204.8 utt/s)
+[21:55:03] INFO:     200/948 utterances (192.1 utt/s)
+[21:55:04] INFO:     300/948 utterances (195.3 utt/s)
+[21:55:04] INFO:     400/948 utterances (194.3 utt/s)
+[21:55:05] INFO:     500/948 utterances (195.9 utt/s)
+[21:55:05] INFO:     600/948 utterances (199.1 utt/s)
+[21:55:06] INFO:     700/948 utterances (199.0 utt/s)
+[21:55:06] INFO:     800/948 utterances (199.8 utt/s)
+[21:55:07] INFO:     900/948 utterances (199.5 utt/s)
+[21:55:07] INFO:   Processed 948/948 utterances in 4.8s (198.9 utt/s)
+[21:55:07] INFO:   Total log-likelihood: 629684.94
+[21:55:07] INFO:   Improvement: 124761.6935 (relative: 24.709%)
+[21:55:07] INFO: === Training Iteration 15/15 ===
+[21:55:07] INFO:     100/948 utterances (206.8 utt/s)
+[21:55:08] INFO:     200/948 utterances (193.0 utt/s)
+[21:55:08] INFO:     300/948 utterances (193.9 utt/s)
+[21:55:09] INFO:     400/948 utterances (195.9 utt/s)
+[21:55:09] INFO:     500/948 utterances (197.1 utt/s)
+[21:55:10] INFO:     600/948 utterances (199.7 utt/s)
+[21:55:10] INFO:     700/948 utterances (199.1 utt/s)
+[21:55:11] INFO:     800/948 utterances (200.0 utt/s)
+[21:55:11] INFO:     900/948 utterances (200.7 utt/s)
+[21:55:12] INFO:   Processed 948/948 utterances in 4.7s (199.9 utt/s)
+[21:55:12] INFO:   Total log-likelihood: 701866.53
+[21:55:12] INFO:   Improvement: 72181.585 (relative: 11.4631%)
+[21:55:12] INFO: Training complete.
+  Training completed in 46.4s
+[21:55:12] INFO: Model saved to models/trained/an4/acoustic_model.json
+
+  Testing (130 utterances — closed-set recognition)...
+  Candidate transcriptions: 123
+  ──────────────────────────────────────────────────────────────────────────────────────────
+  #      ID               REF                           HYP                           Result
+  ──────────────────────────────────────────────────────────────────────────────────────────
+  1      an406-fcaw-b     RUBOUT G M E F THREE NINE     RUBOUT G M E F THREE NINE     OK
+  2      an407-fcaw-b     ERASE C Q Q F SEVEN           ERASE A B F N Q FIFTY SE...   MISS
+  3      an408-fcaw-b     B A O Z FIVE THREE            B A O Z FIVE THREE            OK
+  4      an409-fcaw-b     GO                            GO                            OK
+  5      an410-fcaw-b     RUBOUT N I M N ONE            RUBOUT N I M N ONE            OK
+  6      cen1-fcaw-b      W O O D                       W I L L E T T                 MISS
+  7      cen2-fcaw-b      C I N D Y                     C I N D Y                     OK
+  8      cen3-fcaw-b      ONE THREE SEVEN               ONE THREE SEVEN               OK
+  9      cen4-fcaw-b      M E L V I N                   M E L V I N                   OK
+  10     cen5-fcaw-b      P L E A S A N T H I L L S     P L E A S A N T H I L L S     OK
+  11     cen6-fcaw-b      ONE FIVE TWO THREE SIX        ONE FIVE TWO THREE SIX        OK
+  12     cen7-fcaw-b      SIX FIVE FIVE EIGHT SEVE...   SIX FIVE FIVE EIGHT SEVE...   OK
+  13     cen8-fcaw-b      ELEVEN TWENTY SEVEN FIFT...   ELEVEN TWENTY SEVEN FIFT...   OK
+  14     an416-fjlp-b     NO                            NO                            OK
+  15     an417-fjlp-b     ENTER NINE ONE SIX NINE       ENTER NINE ONE SIX NINE       OK
+  16     an418-fjlp-b     ENTER EIGHT NINETY SEVEN      ENTER EIGHT NINETY SEVEN      OK
+  17     an419-fjlp-b     J P E G FOUR                  S A N D L E R                 MISS
+  18     an420-fjlp-b     ERASE X A G N A SIX THIR...   ERASE X A G N A SIX THIR...   OK
+  19     cen1-fjlp-b      P A T T E R S O N             P L E A S A N T H I L L S     MISS
+  20     cen2-fjlp-b      J A N E T                     J A N E T                     OK
+  21     cen3-fjlp-b      ONE FIFTY                     ONE FIFTY                     OK
+  22     cen4-fjlp-b      S P E E R                     S A N D L E R                 MISS
+  23     cen5-fjlp-b      M C K E E S R O C K S         P I T T S B U R G H           MISS
+  24     cen6-fjlp-b      ONE FIVE ONE THREE SIX        ONE FIVE ONE THREE SIX        OK
+  25     cen7-fjlp-b      THREE THREE ONE OH ONE E...   THREE THREE ONE OH ONE E...   OK
+  26     cen8-fjlp-b      TWELVE TWENTY NINE FIFTY...   TWELVE TWENTY NINE FIFTY...   OK
+  27     an426-fvap-b     ENTER NINE TWO EIGHT          ENTER NINE TWO EIGHT          OK
+  28     an427-fvap-b     ERASE E D Z E FIFTY SIX       ERASE X A G N A SIX THIR...   MISS
+  29     an428-fvap-b     ENTER EIGHT THIRTEEN          ENTER EIGHT THIRTEEN          OK
+  30     an429-fvap-b     RUBOUT E Y F C X FOUR         RUBOUT E Y F C X FOUR         OK
+  31     an430-fvap-b     R H N G A FIFTY FOUR EIG...   R H N G A FIFTY FOUR EIG...   OK
+  32     cen1-fvap-b      P O W E L L                   P O W E L L                   OK
+  33     cen2-fvap-b      V A N E S S A                 V A N E S S A                 OK
+  34     cen3-fvap-b      THREE ZERO TWO ONE            THREE ZERO TWO ONE            OK
+  35     cen4-fvap-b      W I L L E T T                 W I L L E T T                 OK
+  36     cen5-fvap-b      B R E N T W O O D             P I T T S B U R G H           MISS
+  37     cen6-fvap-b      ONE FIVE TWO TWO SEVEN        ONE FIVE TWO TWO SEVEN        OK
+  38     cen7-fvap-b      EIGHT EIGHT FOUR THREE S...   EIGHT EIGHT FOUR THREE S...   OK
+  39     cen8-fvap-b      TEN TWENTY SEVEN SIXTY TWO    TEN TWENTY SEVEN SIXTY TWO    OK
+  40     an431-marh-b     RUBOUT N S V H T SIX FOR...   RUBOUT N S V H T SIX FOR...   OK
+  41     an432-marh-b     X N K U EIGHT                 X N K U EIGHT                 OK
+  42     an433-marh-b     ENTER FOUR FIVE EIGHT TW...   ENTER TWO NINE EIGHT ONE      MISS
+  43     an434-marh-b     ERASE P Q Y V T FIVE NIN...   ERASE P Q Y V T FIVE NIN...   OK
+  44     an435-marh-b     ENTER TWO EIGHTEEN            ENTER TWO EIGHTEEN            OK
+  45     cen1-marh-b      H O U S E R                   H O U S E R                   OK
+  46     cen2-marh-b      A L A N                       A L A N                       OK
+  47     cen3-marh-b      FIFTY TWO NINETEEN            FIFTY TWO NINETEEN            OK
+  48     cen4-marh-b      C E N T R E                   P I T T S B U R G H           MISS
+  49     cen5-marh-b      P I T T S B U R G H           P I T T S B U R G H           OK
+  50     cen6-marh-b      ONE FIVE TWO THREE TWO        ONE FIVE TWO THREE TWO        OK
+  51     cen7-marh-b      SIX EIGHT THREE SIX ZERO...   SIX EIGHT THREE SIX ZERO...   OK
+  52     cen8-marh-b      MAY SECOND NINETEEN SIXT...   ERASE X A G N A SIX THIR...   MISS
+  53     an401-mdms2-b    ENTER SEVEN ONE FIVE FOUR     ENTER SEVEN ONE FIVE FOUR     OK
+  54     an402-mdms2-b    NO                            NO                            OK
+  55     an403-mdms2-b    G F T U ONE THREE THREE ...   G F T U ONE THREE THREE ...   OK
+  56     an404-mdms2-b    L K K N THIRTY EIGHT          L K K N THIRTY EIGHT          OK
+  57     an405-mdms2-b    RUBOUT V Z J H P SEVEN T...   RUBOUT N S V H T SIX FOR...   MISS
+  58     cen1-mdms2-b     S A N D L E R                 S A N D L E R                 OK
+  59     cen2-mdms2-b     D A V I D                     D A V I D                     OK
+  60     cen3-mdms2-b     TWO FORTY                     TWO FORTY                     OK
+  61     cen4-mdms2-b     W I L L O W B E N D           W Y A T U SEVENTY SEVEN ...   MISS
+  62     cen5-mdms2-b     R O C H E S T E R             RUBOUT N S V H T SIX FOR...   MISS
+  63     cen6-mdms2-b     ONE FOUR SIX ONE EIGHT        ONE FOUR SIX ONE EIGHT        OK
+  64     cen7-mdms2-b     SEVEN ONE SIX TWO FOUR F...   TWO SIX EIGHT FOUR SIX N...   MISS
+  65     cen8-mdms2-b     MARCH SEVEN NINETEEN SIX...   JANUARY SEVENTH NINETEEN...   MISS
+  66     an421-menk-b     ENTER TWENTY ONE              ENTER TWENTY ONE              OK
+  67     an422-menk-b     ENTER THIRTY                  ENTER THIRTY                  OK
+  68     an423-menk-b     D A J N H NINETY SIX          D A J N H NINETY SIX          OK
+  69     an424-menk-b     S Y F C D NINE SIX OH ON...   S Y F C D NINE SIX OH ON...   OK
+  70     an425-menk-b     ENTER ONE SEVENTY SIX         ENTER ONE SEVENTY SIX         OK
+  71     cen1-menk-b      K A U F M A N                 K A U F M A N                 OK
+  72     cen2-menk-b      E R I C                       E R I C                       OK
+  73     cen3-menk-b      SIXTY SIX THIRTY THREE        SIXTY SIX THIRTY THREE        OK
+  74     cen4-menk-b      B I R C H W O O D             P I T T S B U R G H           MISS
+  75     cen5-menk-b      P I T T S B U R G H           P I T T S B U R G H           OK
+  76     cen6-menk-b      ONE FIVE TWO ONE SEVEN        ONE FIVE TWO ONE SEVEN        OK
+  77     cen7-menk-b      FOUR TWO ONE EIGHT EIGHT...   FOUR TWO ONE EIGHT EIGHT...   OK
+  78     cen8-menk-b      FIVE TWENTY SEVEN SIXTY ...   FIVE TWENTY SEVEN SIXTY ...   OK
+  79     an396-miry-b     ERASE A B F N Q FIFTY SE...   ERASE A B F N Q FIFTY SE...   OK
+  80     an397-miry-b     T R T F I SEVEN               T R T F I SEVEN               OK
+  81     an398-miry-b     RUBOUT C B W X V FOUR         RUBOUT C B W X V FOUR         OK
+  82     an399-miry-b     W Y A T U SEVENTY SEVEN ...   W Y A T U SEVENTY SEVEN ...   OK
+  83     an400-miry-b     ENTER EIGHT                   ENTER EIGHT                   OK
+  84     cen1-miry-b      Y A N A S A K                 Y A N A S A K                 OK
+  85     cen2-miry-b      I V A N                       I V A N                       OK
+  86     cen3-miry-b      TWELVE THIRTY THREE           TWELVE THIRTY THREE           OK
+  87     cen4-miry-b      M O R E W O O D               M A R G A R E T M O R R ...   MISS
+  88     cen5-miry-b      P I T T S B U R G H           P I T T S B U R G H           OK
+  89     cen6-miry-b      ONE FIVE TWO ONE THREE        ONE FIVE TWO ONE THREE        OK
+  90     cen7-miry-b      TWO SIX EIGHT FOUR SIX N...   TWO SIX EIGHT FOUR SIX N...   OK
+  91     cen8-miry-b      JANUARY SEVENTH NINETEEN...   JANUARY SEVENTH NINETEEN...   OK
+  92     an436-mjgm-b     ENTER SEVEN                   ENTER SEVEN                   OK
+  93     an437-mjgm-b     A B V J NINETY FOUR           A B V J NINETY FOUR           OK
+  94     an438-mjgm-b     RUBOUT G R A G EIGHTY FIVE    RUBOUT G R A G EIGHTY FIVE    OK
+  95     an439-mjgm-b     ENTER FIVE SIX EIGHT          ENTER FIVE SIX EIGHT          OK
+  96     an440-mjgm-b     STOP                          STOP                          OK
+  97     cen1-mjgm-b      M Y E R S                     M Y E R S                     OK
+  98     cen2-mjgm-b      J O H N                       J O H N                       OK
+  99     cen3-mjgm-b      TWO TWO SIX                   TWO TWO SIX                   OK
+  100    cen4-mjgm-b      C E D A R V I L L E           P L E A S A N T H I L L S     MISS
+  101    cen5-mjgm-b      P I T T S B U R G H           P I T T S B U R G H           OK
+  102    cen6-mjgm-b      ONE FIVE TWO TWO FOUR         ONE FIVE TWO TWO FOUR         OK
+  103    cen7-mjgm-b      SIX EIGHT THREE THREE OH...   SIX EIGHT THREE THREE OH...   OK
+  104    cen8-mjgm-b      NOVEMBER NINTH SIXTY FIVE     NOVEMBER NINTH SIXTY FIVE     OK
+  105    an391-mjwl-b     ENTER TWO NINE EIGHT ONE      ENTER TWO NINE EIGHT ONE      OK
+  106    an392-mjwl-b     REPEAT                        ENTER EIGHT                   MISS
+  107    an393-mjwl-b     ERASE U D B E FIVE            ERASE P Q Y V T FIVE NIN...   MISS
+  108    an394-mjwl-b     RUBOUT U B U T R SIX          RUBOUT U B U T R SIX          OK
+  109    an395-mjwl-b     ENTER ONE OH FOUR             ENTER ONE OH FOUR             OK
+  110    cen1-mjwl-b      L E V I S O N                 L E V I S O N                 OK
+  111    cen2-mjwl-b      J E F F R E Y                 J E F F R E Y                 OK
+  112    cen3-mjwl-b      NINETEEN                      NINETEEN                      OK
+  113    cen4-mjwl-b      P H I N N E Y                 P H I N N E Y                 OK
+  114    cen5-mjwl-b      L E X I N G T O N             L E X I N G T O N             OK
+  115    cen6-mjwl-b      OH TWO ONE SEVEN THREE        OH TWO ONE SEVEN THREE        OK
+  116    cen7-mjwl-b      EIGHT SIX TWO OH THREE E...   EIGHT SIX TWO OH THREE E...   OK
+  117    cen8-mjwl-b      JUNE EIGHTEENTH NINETEEN...   JUNE EIGHTEENTH NINETEEN...   OK
+  118    an441-mmxg-b     X K I T B TWO SIX ONE ONE     X K I T B TWO SIX ONE ONE     OK
+  119    an442-mmxg-b     YES                           YES                           OK
+  120    an443-mmxg-b     NO                            NO                            OK
+  121    an444-mmxg-b     ERASE K M H N I SIX OH F...   ERASE K M H N I SIX OH F...   OK
+  122    an445-mmxg-b     ERASE F O X K EIGHT           SIX FIVE FIVE EIGHT SEVE...   MISS
+  123    cen1-mmxg-b      G I N S B E R G               P I T T S B U R G H           MISS
+  124    cen2-mmxg-b      M I C H A E L                 M I C H A E L                 OK
+  125    cen3-mmxg-b      A SEVEN                       A SEVEN                       OK
+  126    cen4-mmxg-b      M A R G A R E T M O R R ...   M A R G A R E T M O R R ...   OK
+  127    cen5-mmxg-b      P I T T S B U R G H           P I T T S B U R G H           OK
+  128    cen6-mmxg-b      ONE FIVE TWO ONE THREE        ONE FIVE TWO ONE THREE        OK
+  129    cen7-mmxg-b      FOUR ONE TWO TWO SIX EIG...   FOUR ONE TWO TWO SIX EIG...   OK
+  130    cen8-mmxg-b      OCTOBER TWENTY FOUR NINE...   OCTOBER TWENTY FOUR NINE...   OK
+  ──────────────────────────────────────────────────────────────────────────────────────────
+
+  RESULTS: 107/130 = 82.3% accuracy
+  (Closed-set: each utterance scored against 123 candidate transcriptions)
+  Training time: 46.4s
+  Model: 4G × 34 phones × 3 states = 32232 parameters
+======================================================================

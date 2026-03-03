@@ -1,0 +1,65 @@
+# ============================================================================
+# RubySpeech — .gitignore
+# ============================================================================
+
+# ── Large datasets (download separately) ──────────────────────────────────
+data/audio/
+data/text_corpus/
+data/tmp/
+
+# ── Extracted features (regenerable) ──────────────────────────────────────
+data/features/
+data/features-raw/
+
+# ── Pre-trained models (download separately) ──────────────────────────────
+models/vosk/
+models/trained/
+
+# ── Root-level model file ─────────────────────────────────────────────────
+/acoustic_model.json
+
+# ── Vosk native library (download separately) ─────────────────────────────
+ext/vosk/
+
+# ── Compiled C extension artifacts ────────────────────────────────────────
+ext/ruby_speech_native/*.so
+ext/ruby_speech_native/*.o
+ext/ruby_speech_native/*.dll
+ext/ruby_speech_native/*.def
+ext/ruby_speech_native/*.bundle
+ext/ruby_speech_native/Makefile
+ext/ruby_speech_native/mkmf.log
+
+# ── Archives ──────────────────────────────────────────────────────────────
+*.zip
+*.tar.gz
+*.gz
+!data/dictionary/**
+
+# ── OS / Editor ───────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# ── Ruby ──────────────────────────────────────────────────────────────────
+*.gem
+*.rbc
+.bundle/
+vendor/bundle/
+tmp/
+log/
+logs/
+
+# ── Logs ──────────────────────────────────────────────────────────────────
+*.log
+
+# ── Claude / AI ───────────────────────────────────────────────────────────
+.claude/
+
+# ── Misc ──────────────────────────────────────────────────────────────────
+*.bak
+*.tmp

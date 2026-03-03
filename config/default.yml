@@ -1,0 +1,102 @@
+# ============================================================================
+# RubySpeech Default Configuration
+# ============================================================================
+# These parameters match PocketSphinx defaults and standard speech recognition
+# literature. Modify with care — they are tightly coupled.
+# ============================================================================
+
+# --- Audio Capture ---
+audio:
+  sample_rate: 16000          # Hz — standard for speech (Nyquist covers 0-8kHz)
+  bit_depth: 16               # bits per sample — signed PCM int16
+  channels: 1                 # mono
+  format: "S16_LE"            # signed 16-bit little-endian
+  buffer_samples: 2048        # samples per read (~128ms at 16kHz)
+  device: null                # null = system default mic
+
+# --- MFCC Feature Extraction ---
+# Matches PocketSphinx feat.params defaults
+mfcc:
+  frame_length_ms: 25.0       # window size in milliseconds (400 samples at 16kHz)
+  frame_shift_ms: 10.0        # step between frames (160 samples at 16kHz)
+  num_mel_filters: 26         # number of triangular Mel filterbank channels
+  num_cepstra: 13             # number of MFCC coefficients to keep (after DCT)
+  fft_size: 512               # FFT points (next power of 2 >= frame_length)
+  low_freq: 0                 # Hz — lower edge of Mel filterbank
+  high_freq: 8000             # Hz — upper edge (= sample_rate / 2)
+  pre_emphasis: 0.97          # pre-emphasis coefficient (boost high freq)
+  cepstral_lifter: 22         # sinusoidal liftering coefficient
+  use_deltas: true            # append delta (velocity) features
+  use_delta_deltas: true      # append delta-delta (acceleration) features
+  use_cmvn: true              # apply Cepstral Mean and Variance Normalization
+  cmvn_normalize_variance: true # also normalize variance (not just mean)
+  # Final feature vector size:
+  #   13 static + 13 delta + 13 delta-delta = 39 dimensions per frame
+
+# --- Acoustic Model (GMM-HMM) ---
+acoustic_model:
+  num_states_per_phone: 3     # HMM states per phoneme (standard: 3 = onset/middle/end)
+  num_gaussians: 8            # Gaussian mixture components per state (start small, increase to 16/32)
+  silence_phone: "SIL"        # silence phoneme name
+  covariance_type: "diagonal" # diagonal covariance matrix (faster, standard)
+  min_variance: 1.0e-4        # variance floor to prevent numerical issues
+  transition_init: "left_right" # left-to-right HMM topology with self-loops
+
+# --- Training (Baum-Welch / EM) ---
+training:
+  num_iterations: 30          # EM iterations for GMM-HMM training
+  convergence_threshold: 0.001 # stop if log-likelihood improvement < this
+  batch_size: 1000            # utterances per batch (for memory management)
+  num_gaussians_schedule:     # gradually increase Gaussians
+    - iteration: 1
+      gaussians: 1            # start with single Gaussian
+    - iteration: 5
+      gaussians: 2            # split to 2
+    - iteration: 10
+      gaussians: 4            # split to 4
+    - iteration: 15
+      gaussians: 8            # split to 8
+    - iteration: 20
+      gaussians: 16           # split to 16 (final)
+
+# --- Language Model (N-gram) ---
+language_model:
+  order: 4                    # 4-gram
+  discount_method: "kneser_ney" # smoothing method (kneser_ney | witten_bell | add_k)
+  add_k_value: 0.01           # only used if discount_method = add_k
+  min_count: 2                # prune n-grams with count < this
+  vocabulary_size: 50000      # max vocabulary size (0 = unlimited)
+  unk_token: "<UNK>"          # unknown word token
+  start_token: "<s>"          # sentence start token
+  end_token: "</s>"           # sentence end token
+
+# --- Pronunciation Dictionary ---
+dictionary:
+  silence_word: "<sil>"
+  phoneme_set: "cmudict"      # cmudict (39 ARPAbet phones) or timit (61 phones)
+
+# --- Decoder (Viterbi Search) ---
+decoder:
+  beam_width: 1.0e-50         # main beam pruning threshold (log prob)
+  word_beam: 1.0e-30          # word-end beam
+  phone_beam: 1.0e-20         # phone-level beam
+  lm_weight: 9.5              # language model weight (scales LM score vs AM score)
+  word_insertion_penalty: 0.65 # penalty for inserting a word (controls verbosity)
+  silence_probability: 0.5    # probability of silence between words
+
+# --- Voice Activity Detection ---
+vad:
+  threshold: 2.0              # log-ratio threshold between signal and noise
+  pre_speech_frames: 20       # frames of speech needed to trigger start
+  post_speech_frames: 50      # frames of silence needed to trigger end
+
+# --- Paths ---
+paths:
+  acoustic_model_dir: "models/trained/acoustic"
+  language_model_file: "models/trained/language/ngram.lm"
+  dictionary_file: "data/dictionary/cmudict.dict"
+  datasets_dir: "data/audio"
+  librispeech_dir: "data/audio/librispeech"
+  timit_dir: "data/audio/timit"
+  text_corpus_dir: "data/text_corpus"
+  features_dir: "data/features"

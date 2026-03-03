@@ -1,0 +1,10 @@
+Experiment 6: Vosk + Custom 4-gram LM Rescoring
+Date: 2026-03-02 10:26
+Vosk model: vosk-model-small-en-us-0.15
+LM: 4-gram, 50003 vocab
+N-best: 10, LM weight: 0.8
+
+Vosk 1-best WER: 15.9%
+Rescored WER:    15.0%
+Improvement:     0.9%
+Improved/Degraded/Unchanged: 12/5/33

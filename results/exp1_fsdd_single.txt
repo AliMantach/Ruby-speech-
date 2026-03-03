@@ -1,0 +1,267 @@
+C:/Users/MANTACH/Downloads/ruby_speech-1 - Copy/ruby_speech/lib/ruby_speech.rb:24: warning: already initialized constant RUBY_SPEECH_NATIVE
+bin/exp1_fsdd_single.rb:19: warning: previous definition of RUBY_SPEECH_NATIVE was here
+======================================================================
+  Experiment 1: FSDD Single-Speaker Digit Recognition
+  Speaker: george | Gaussians: 4 | Iterations: 15
+  CMVN: per-utterance | Native: true
+======================================================================
+
+  Train: 400 | Test: 100
+  Extracting MFCC features...
+  Done: 500 utterances in 0.9s
+
+  Training (400 utterances, 4G, 15 iterations)...
+[21:43:31] INFO: Starting acoustic model training with 400 utterances
+[21:43:31] INFO: Phoneme inventory: 20 phones
+[21:43:31] INFO: Feature dimensionality: 39
+[21:43:31] INFO: Flat-start initialization...
+[21:43:31] INFO:   Global mean/variance computed from 17219 frames
+[21:43:31] INFO: === Training Iteration 1/15 ===
+[21:43:31] INFO:   Split Gaussians → 1 components per state
+[21:43:31] INFO:     100/400 utterances (3288.1 utt/s)
+[21:43:31] INFO:     200/400 utterances (3614.4 utt/s)
+[21:43:31] INFO:     300/400 utterances (3508.7 utt/s)
+[21:43:32] INFO:     400/400 utterances (3470.1 utt/s)
+[21:43:32] INFO:   Processed 400/400 utterances in 0.1s (3465.2 utt/s)
+[21:43:32] INFO:   Total log-likelihood: -136718.78
+[21:43:32] INFO:   Improvement: Infinity (relative: Infinity%)
+[21:43:32] INFO: === Training Iteration 2/15 ===
+[21:43:32] INFO:     100/400 utterances (3268.9 utt/s)
+[21:43:32] INFO:     200/400 utterances (3562.3 utt/s)
+[21:43:32] INFO:     300/400 utterances (3355.7 utt/s)
+[21:43:32] INFO:     400/400 utterances (3278.0 utt/s)
+[21:43:32] INFO:   Processed 400/400 utterances in 0.1s (3257.3 utt/s)
+[21:43:32] INFO:   Total log-likelihood: -136718.78
+[21:43:32] INFO:   Improvement: 0.0 (relative: 0.0%)
+[21:43:32] INFO: === Training Iteration 3/15 ===
+[21:43:32] INFO:     100/400 utterances (3391.7 utt/s)
+[21:43:32] INFO:     200/400 utterances (3449.4 utt/s)
+[21:43:32] INFO:     300/400 utterances (3367.3 utt/s)
+[21:43:32] INFO:     400/400 utterances (3373.5 utt/s)
+[21:43:32] INFO:   Processed 400/400 utterances in 0.1s (3351.4 utt/s)
+[21:43:32] INFO:   Total log-likelihood: -75434.73
+[21:43:32] INFO:   Improvement: 61284.0482 (relative: 44.8249%)
+[21:43:32] INFO: === Training Iteration 4/15 ===
+[21:43:32] INFO:     100/400 utterances (3323.6 utt/s)
+[21:43:32] INFO:     200/400 utterances (3563.7 utt/s)
+[21:43:32] INFO:     300/400 utterances (3497.8 utt/s)
+[21:43:32] INFO:     400/400 utterances (3406.1 utt/s)
+[21:43:32] INFO:   Processed 400/400 utterances in 0.1s (3376.7 utt/s)
+[21:43:32] INFO:   Total log-likelihood: -25859.65
+[21:43:32] INFO:   Improvement: 49575.0773 (relative: 65.7192%)
+[21:43:32] INFO: === Training Iteration 5/15 ===
+[21:43:32] INFO:     100/400 utterances (3327.1 utt/s)
+[21:43:32] INFO:     200/400 utterances (3550.2 utt/s)
+[21:43:32] INFO:     300/400 utterances (3496.3 utt/s)
+[21:43:32] INFO:     400/400 utterances (3437.5 utt/s)
+[21:43:32] INFO:   Processed 400/400 utterances in 0.1s (3413.6 utt/s)
+[21:43:32] INFO:   Total log-likelihood: -14304.98
+[21:43:32] INFO:   Improvement: 11554.6671 (relative: 44.6822%)
+[21:43:32] INFO: === Training Iteration 6/15 ===
+[21:43:32] INFO:   Split Gaussians → 2 components per state
+[21:43:32] INFO:     100/400 utterances (2141.4 utt/s)
+[21:43:32] INFO:     200/400 utterances (2264.8 utt/s)
+[21:43:32] INFO:     300/400 utterances (2210.6 utt/s)
+[21:43:32] INFO:     400/400 utterances (2175.2 utt/s)
+[21:43:32] INFO:   Processed 400/400 utterances in 0.2s (2156.9 utt/s)
+[21:43:32] INFO:   Total log-likelihood: -17792.88
+[21:43:32] INFO:   Improvement: -3487.9 (relative: 24.3824%)
+[21:43:32] INFO: === Training Iteration 7/15 ===
+[21:43:32] INFO:     100/400 utterances (2124.7 utt/s)
+[21:43:32] INFO:     200/400 utterances (2286.1 utt/s)
+[21:43:32] INFO:     300/400 utterances (2232.3 utt/s)
+[21:43:32] INFO:     400/400 utterances (2206.9 utt/s)
+[21:43:32] INFO:   Processed 400/400 utterances in 0.2s (2190.9 utt/s)
+[21:43:32] INFO:   Total log-likelihood: 893.89
+[21:43:32] INFO:   Improvement: 18686.7697 (relative: 105.0238%)
+[21:43:32] INFO: === Training Iteration 8/15 ===
+[21:43:32] INFO:     100/400 utterances (2186.1 utt/s)
+[21:43:32] INFO:     200/400 utterances (2330.3 utt/s)
+[21:43:33] INFO:     300/400 utterances (2244.5 utt/s)
+[21:43:33] INFO:     400/400 utterances (2168.4 utt/s)
+[21:43:33] INFO:   Processed 400/400 utterances in 0.2s (2152.0 utt/s)
+[21:43:33] INFO:   Total log-likelihood: 20806.01
+[21:43:33] INFO:   Improvement: 19912.1284 (relative: 2227.5936%)
+[21:43:33] INFO: === Training Iteration 9/15 ===
+[21:43:33] INFO:     100/400 utterances (2081.0 utt/s)
+[21:43:33] INFO:     200/400 utterances (2194.0 utt/s)
+[21:43:33] INFO:     300/400 utterances (2161.5 utt/s)
+[21:43:33] INFO:     400/400 utterances (2148.3 utt/s)
+[21:43:33] INFO:   Processed 400/400 utterances in 0.2s (2133.1 utt/s)
+[21:43:33] INFO:   Total log-likelihood: 32393.27
+[21:43:33] INFO:   Improvement: 11587.2599 (relative: 55.6919%)
+[21:43:33] INFO: === Training Iteration 10/15 ===
+[21:43:33] INFO:     100/400 utterances (2143.8 utt/s)
+[21:43:33] INFO:     200/400 utterances (2266.0 utt/s)
+[21:43:33] INFO:     300/400 utterances (2228.7 utt/s)
+[21:43:33] INFO:     400/400 utterances (2194.5 utt/s)
+[21:43:33] INFO:   Processed 400/400 utterances in 0.2s (2178.6 utt/s)
+[21:43:33] INFO:   Total log-likelihood: 38348.64
+[21:43:33] INFO:   Improvement: 5955.3647 (relative: 18.3846%)
+[21:43:33] INFO: === Training Iteration 11/15 ===
+[21:43:33] INFO:   Split Gaussians → 4 components per state
+[21:43:33] INFO:     100/400 utterances (1344.7 utt/s)
+[21:43:33] INFO:     200/400 utterances (1401.6 utt/s)
+[21:43:33] INFO:     300/400 utterances (1363.7 utt/s)
+[21:43:33] INFO:     400/400 utterances (1349.4 utt/s)
+[21:43:33] INFO:   Processed 400/400 utterances in 0.3s (1338.4 utt/s)
+[21:43:33] INFO:   Total log-likelihood: 33977.27
+[21:43:33] INFO:   Improvement: -4371.3643 (relative: 11.399%)
+[21:43:33] INFO: === Training Iteration 12/15 ===
+[21:43:33] INFO:     100/400 utterances (1292.2 utt/s)
+[21:43:33] INFO:     200/400 utterances (1386.3 utt/s)
+[21:43:33] INFO:     300/400 utterances (1359.4 utt/s)
+[21:43:34] INFO:     400/400 utterances (1336.0 utt/s)
+[21:43:34] INFO:   Processed 400/400 utterances in 0.3s (1324.6 utt/s)
+[21:43:34] INFO:   Total log-likelihood: 49193.31
+[21:43:34] INFO:   Improvement: 15216.0407 (relative: 44.783%)
+[21:43:34] INFO: === Training Iteration 13/15 ===
+[21:43:34] INFO:     100/400 utterances (1342.1 utt/s)
+[21:43:34] INFO:     200/400 utterances (1415.1 utt/s)
+[21:43:34] INFO:     300/400 utterances (1374.7 utt/s)
+[21:43:34] INFO:     400/400 utterances (1356.0 utt/s)
+[21:43:34] INFO:   Processed 400/400 utterances in 0.3s (1345.2 utt/s)
+[21:43:34] INFO:   Total log-likelihood: 63019.34
+[21:43:34] INFO:   Improvement: 13826.0302 (relative: 28.1055%)
+[21:43:34] INFO: === Training Iteration 14/15 ===
+[21:43:34] INFO:     100/400 utterances (1358.1 utt/s)
+[21:43:34] INFO:     200/400 utterances (1417.3 utt/s)
+[21:43:34] INFO:     300/400 utterances (1373.7 utt/s)
+[21:43:34] INFO:     400/400 utterances (1330.1 utt/s)
+[21:43:34] INFO:   Processed 400/400 utterances in 0.3s (1319.2 utt/s)
+[21:43:34] INFO:   Total log-likelihood: 73969.0
+[21:43:34] INFO:   Improvement: 10949.6579 (relative: 17.3751%)
+[21:43:34] INFO: === Training Iteration 15/15 ===
+[21:43:34] INFO:     100/400 utterances (1317.1 utt/s)
+[21:43:34] INFO:     200/400 utterances (1385.1 utt/s)
+[21:43:34] INFO:     300/400 utterances (1344.0 utt/s)
+[21:43:34] INFO:     400/400 utterances (1307.5 utt/s)
+[21:43:34] INFO:   Processed 400/400 utterances in 0.3s (1297.4 utt/s)
+[21:43:34] INFO:   Total log-likelihood: 79555.46
+[21:43:34] INFO:   Improvement: 5586.4563 (relative: 7.5524%)
+[21:43:34] INFO: Training complete.
+  Training completed in 3.1s
+[21:43:34] INFO: Model saved to models/trained/fsdd_single_speaker/acoustic_model.json
+
+  Testing (100 utterances)...
+  ────────────────────────────────────────────────────────────
+  ID                    REF       HYP       Result
+  ────────────────────────────────────────────────────────────
+  0_george_40           ZERO      ZERO      OK
+  0_george_41           ZERO      ZERO      OK
+  0_george_42           ZERO      ZERO      OK
+  0_george_43           ZERO      ZERO      OK
+  0_george_44           ZERO      ZERO      OK
+  0_george_45           ZERO      ZERO      OK
+  0_george_46           ZERO      ZERO      OK
+  0_george_47           ZERO      ZERO      OK
+  0_george_48           ZERO      ZERO      OK
+  0_george_49           ZERO      ZERO      OK
+  1_george_40           ONE       ONE       OK
+  1_george_41           ONE       ONE       OK
+  1_george_42           ONE       ONE       OK
+  1_george_43           ONE       ONE       OK
+  1_george_44           ONE       ONE       OK
+  1_george_45           ONE       ONE       OK
+  1_george_46           ONE       ONE       OK
+  1_george_47           ONE       ONE       OK
+  1_george_48           ONE       ONE       OK
+  1_george_49           ONE       ONE       OK
+  2_george_40           TWO       TWO       OK
+  2_george_41           TWO       TWO       OK
+  2_george_42           TWO       TWO       OK
+  2_george_43           TWO       TWO       OK
+  2_george_44           TWO       TWO       OK
+  2_george_45           TWO       TWO       OK
+  2_george_46           TWO       TWO       OK
+  2_george_47           TWO       TWO       OK
+  2_george_48           TWO       TWO       OK
+  2_george_49           TWO       TWO       OK
+  3_george_40           THREE     THREE     OK
+  3_george_41           THREE     THREE     OK
+  3_george_42           THREE     THREE     OK
+  3_george_43           THREE     THREE     OK
+  3_george_44           THREE     THREE     OK
+  3_george_45           THREE     THREE     OK
+  3_george_46           THREE     THREE     OK
+  3_george_47           THREE     THREE     OK
+  3_george_48           THREE     THREE     OK
+  3_george_49           THREE     THREE     OK
+  4_george_40           FOUR      FOUR      OK
+  4_george_41           FOUR      FOUR      OK
+  4_george_42           FOUR      FOUR      OK
+  4_george_43           FOUR      FOUR      OK
+  4_george_44           FOUR      FOUR      OK
+  4_george_45           FOUR      FOUR      OK
+  4_george_46           FOUR      FOUR      OK
+  4_george_47           FOUR      FOUR      OK
+  4_george_48           FOUR      FOUR      OK
+  4_george_49           FOUR      FOUR      OK
+  5_george_40           FIVE      FIVE      OK
+  5_george_41           FIVE      FIVE      OK
+  5_george_42           FIVE      FIVE      OK
+  5_george_43           FIVE      FIVE      OK
+  5_george_44           FIVE      FIVE      OK
+  5_george_45           FIVE      FIVE      OK
+  5_george_46           FIVE      FIVE      OK
+  5_george_47           FIVE      FIVE      OK
+  5_george_48           FIVE      FIVE      OK
+  5_george_49           FIVE      FIVE      OK
+  6_george_40           SIX       SIX       OK
+  6_george_41           SIX       SIX       OK
+  6_george_42           SIX       SIX       OK
+  6_george_43           SIX       SIX       OK
+  6_george_44           SIX       SIX       OK
+  6_george_45           SIX       SIX       OK
+  6_george_46           SIX       SIX       OK
+  6_george_47           SIX       SIX       OK
+  6_george_48           SIX       SIX       OK
+  6_george_49           SIX       SIX       OK
+  7_george_40           SEVEN     SEVEN     OK
+  7_george_41           SEVEN     SEVEN     OK
+  7_george_42           SEVEN     SEVEN     OK
+  7_george_43           SEVEN     SEVEN     OK
+  7_george_44           SEVEN     SEVEN     OK
+  7_george_45           SEVEN     SEVEN     OK
+  7_george_46           SEVEN     SEVEN     OK
+  7_george_47           SEVEN     SEVEN     OK
+  7_george_48           SEVEN     SEVEN     OK
+  7_george_49           SEVEN     SEVEN     OK
+  8_george_40           EIGHT     EIGHT     OK
+  8_george_41           EIGHT     EIGHT     OK
+  8_george_42           EIGHT     EIGHT     OK
+  8_george_43           EIGHT     EIGHT     OK
+  8_george_44           EIGHT     EIGHT     OK
+  8_george_45           EIGHT     EIGHT     OK
+  8_george_46           EIGHT     EIGHT     OK
+  8_george_47           EIGHT     EIGHT     OK
+  8_george_48           EIGHT     EIGHT     OK
+  8_george_49           EIGHT     EIGHT     OK
+  9_george_40           NINE      NINE      OK
+  9_george_41           NINE      NINE      OK
+  9_george_42           NINE      NINE      OK
+  9_george_43           NINE      NINE      OK
+  9_george_44           NINE      NINE      OK
+  9_george_45           NINE      NINE      OK
+  9_george_46           NINE      NINE      OK
+  9_george_47           NINE      NINE      OK
+  9_george_48           NINE      NINE      OK
+  9_george_49           NINE      NINE      OK
+  ────────────────────────────────────────────────────────────
+
+  RESULTS: 100/100 = 100.0% accuracy (WER: 0.0%)
+  Training time: 3.1s
+  Model: 4G × 20 phones × 3 states = 18960 parameters
+
+  Per-digit breakdown:
+    EIGHT   : 10/10 = 100%
+    FIVE    : 10/10 = 100%
+    FOUR    : 10/10 = 100%
+    NINE    : 10/10 = 100%
+    ONE     : 10/10 = 100%
+    SEVEN   : 10/10 = 100%
+    SIX     : 10/10 = 100%
+    THREE   : 10/10 = 100%
+    TWO     : 10/10 = 100%
+    ZERO    : 10/10 = 100%
+======================================================================
